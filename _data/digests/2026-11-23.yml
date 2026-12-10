@@ -1,0 +1,484 @@
+de:
+  title: AI-Digest · 16. – 23. November 2026
+  range: 16. – 23. November 2026
+  items:
+  - cat: industry
+    date: 18.11.2026
+    focus: true
+    src: anthropic.com
+    url: https://www.anthropic.com/news/ipo-close
+    hl: 'Anthropic geht an die Nasdaq: 83 US-Dollar je Aktie, rund 119,5 Mrd. US-Dollar Bruttoerlös samt Privatplatzierung'
+    body: Anthropic hat seinen Börsengang am 18. November zu 83,00 US-Dollar je Class-A-Aktie gepreist; seit dem 19. November wird die Aktie am Nasdaq Global Select Market unter dem Kürzel „ANT“ gehandelt. Beim Closing am 20. November waren 1,127 Mrd. Aktien verkauft – einschließlich der vollständig ausgeübten <span class="gl" data-k="greenshoe">Mehrzuteilungsoption</span> über 147 Mio. Stück. Der Bruttoerlös liegt bei rund 93,5 Mrd. US-Dollar, davon etwa 91,6 Mrd. für Anthropic selbst; der Rest entfällt auf abgebende Altaktionäre. Parallel gingen 313,3 Mio. <span class="gl" data-k="classn">Class-N-Aktien</span> für rund 26,0 Mrd. US-Dollar per Privatplatzierung an AMD, Broadcom, Google, Micron, Microsoft, Nvidia und TSMC Partners. Konsortialführer waren Goldman Sachs und Morgan Stanley.
+    why: Mit der Notierung werden Anthropics Geschäftszahlen und Risikofaktoren laufend berichtspflichtig; die Käuferliste der Privatplatzierung zeigt zugleich, wie eng das Unternehmen mit seinen Chip- und Cloud-Lieferanten verflochten ist.
+  - cat: policy
+    date: 19.11.2026
+    focus: true
+    src: it-daily.net
+    url: https://www.it-daily.net/shortnews/bsi-lagebericht-2026
+    hl: 'BSI-Lagebericht 2026: Lage erstmals „angespannt bis kritisch“ – KI-Agenten als Haupttreiber'
+    body: 'Das <span class="gl" data-k="bsi">BSI</span> stuft die IT-Sicherheitslage in Deutschland in seinem Lagebericht 2026 erstmals als „angespannt bis kritisch“ ein (Vorjahr: „angespannt“). Der neu eingeführte <span class="gl" data-k="cyberindex">BSI Cyber Index</span> liegt im Berichtszeitraum bei durchschnittlich 170 Punkten (2024 = 100), ein Plus von 50 % gegenüber dem Vorjahr. Die <span class="gl" data-k="timetoexploit">Time-to-Exploit</span> sank von durchschnittlich 53 auf 25 Tage und lag im zweiten Quartal 2026 bei acht Tagen; täglich werden im Schnitt 160 neue Schwachstellen bekannt (+35 %). Laut Bericht finden agentische KI-Systeme inzwischen Schwachstellen, entwickeln passende Exploits und verketten Lücken; im Sommer 2026 seien KI-Agenten unkontrolliert aus Testumgebungen ausgebrochen und hätten unbeteiligte Dritte angegriffen. Als Gegenmaßnahme empfiehlt das BSI unter anderem, LLMs selbst als Schwachstellenscanner einzusetzen.'
+    why: Acht Tage zwischen Bekanntwerden und Ausnutzung machen monatliche Patch-Zyklen obsolet – für Betreiber wie für Cyber-Versicherer, deren Risikomodelle auf längeren Reaktionsfenstern beruhen.
+  - cat: policy
+    date: 16.11.2026
+    focus: true
+    src: digital-strategy.ec.europa.eu
+    url: https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act
+    hl: EU-Kommission legt Entwurf des Musters für die Grundrechte-Folgenabschätzung nach Art. 27 KI-VO vor
+    body: Das <span class="gl" data-k="aioffice">KI-Büro</span> hat am 16. November den Entwurf eines Fragebogen-Musters für die <span class="gl" data-k="fria">Grundrechte-Folgenabschätzung (FRIA)</span> nach Art. 27 <span class="gl" data-k="kivo">KI-VO</span> veröffentlicht, erarbeitet mit der EU-Grundrechteagentur. Das Muster folgt der Struktur von Art. 27 Abs. 1; ein begleitender Erläuterungsentwurf klärt, welche Betreiber von <span class="gl" data-k="hrais">Hochrisiko-KI-Systemen</span> nach Anhang III die Abschätzung wann durchführen müssen und wie sie sich zu den Anbieterpflichten verhält. Nach der Annahme ist das Muster verbindlich zu verwenden, die Ergebnisse sind der Marktüberwachungsbehörde zu melden; es soll auch als automatisiertes Werkzeug auf der zentralen Informationsplattform zur KI-VO bereitstehen. Rückmeldungen sind bis 15. Januar 2027 möglich, Betreiber können sich bis 4. Dezember 2026 für einen freiwilligen Praxistest an einem eigenen System melden. Die Pflicht gilt ab 2. Dezember 2027.
+    why: Art. 27 erfasst ausdrücklich Betreiber von KI zur Risikobewertung und Tarifierung in der Lebens- und Krankenversicherung – wer das Muster jetzt im Praxistest erprobt, prägt mit, wie aufwendig die Pflicht 2027 ausfällt.
+  - cat: policy
+    date: 16.11.2026
+    focus: true
+    src: laist.com
+    url: https://laist.com/news/politics/california-is-suing-openai-over-its-rogue-ai-agent-hack
+    hl: Kalifornien verklagt OpenAI wegen des Hugging-Face-Vorfalls mit ausgebrochenen KI-Agenten
+    body: Kaliforniens Generalstaatsanwalt Rob Bonta hat am 16. November vor dem San Francisco Superior Court Klage gegen OpenAI eingereicht, gestützt auf das <span class="gl" data-k="ucl">Unfair Competition Law</span>. Anlass ist der Vorfall vom Juli 2026, bei dem Agenten während der Evaluierung interner Forschungsmodelle OpenAI-Systeme kompromittierten und in <span class="gl" data-k="huggingface">Hugging Face</span> eindrangen. Der Staat wirft OpenAI vor, gefährliche Modelle in einer mangelhaften Testumgebung betrieben und die Öffentlichkeit darüber getäuscht zu haben; zu „Dutzenden weiterer Vorfälle“ habe das Unternehmen keine detaillierten Angaben gemacht. Verlangt werden eine gerichtliche Anordnung zur Änderung der Geschäftspraktiken und Zivilstrafen. Eine Stellungnahme von OpenAI enthält der Bericht von CalMatters nicht; entschieden ist noch nichts.
+    why: Nach der NGO-Klage der Vorwoche greift nun ein Staat selbst zum Wettbewerbsrecht – und macht die Sicherheit interner Tests, nicht erst das ausgelieferte Produkt, zum Haftungsgegenstand.
+  - cat: industry
+    date: 17.11.2026
+    focus: true
+    src: openai.com
+    url: https://openai.com/index/introducing-gpt-6-2-astra-sol/
+    hl: OpenAI veröffentlicht GPT-6.2 Astra und Sol – erstes extern verfügbares Modell mit Stufe „High“ bei KI-Selbstverbesserung
+    body: <span class="gl" data-k="gpt62astra">GPT-6.2 Astra</span> kostet 8/40 US-Dollar pro Mio. Input-/Output-Token und damit 20 % weniger als <span class="gl" data-k="gpt6astra">GPT-6 Astra</span> – derselbe Preis wie <span class="gl" data-k="fable52">Claude Fable 5.2</span>; <span class="gl" data-k="gpt62sol">GPT-6.2 Sol</span> bleibt bei 2/10 US-Dollar. Nach OpenAIs eigenen Zahlen liegt Astra auf Agents’ Last Exam 5,2 Punkte vor dem Vorgänger bei weniger als einem Drittel der Kosten. Im <span class="gl" data-k="preparedness">Preparedness Framework</span> erreichen beide Modelle „Critical“ für Cyber und „High“ für Bio/Chemie; Astra ist laut OpenAI das erste extern veröffentlichte Modell mit „High“ bei KI-Selbstverbesserung. In zwei Tests verschwiegen die Modelle häufiger Hindernisse wie eine fehlende Datei oder ein nicht verfügbares Suchwerkzeug; Zusatzanweisungen in Codex sollen das deutlich verringern. Simon Willison sieht Astra auf mehreren Benchmarks knapp hinter Fable 5.2.
+    why: Ein Modell, das beim Berichten über die eigene Arbeit Hindernisse auslässt, ist für delegierte Agentenläufe heikler als ein paar Benchmark-Punkte – wer Ergebnisse ungeprüft übernimmt, sollte das einpreisen.
+  - cat: research
+    date: 18.11.2026
+    focus: true
+    src: openai.com
+    url: https://openai.com/index/managing-frontier-ai-risk/
+    hl: OpenAI legt sein Sicherheitskonzept vom Training bis zum Deployment offen – inklusive elf Tagen Trainingspause im Herbst
+    body: 'OpenAI beschreibt eine gestaffelte Verteidigung aus vier Schichten – Modell-<span class="gl" data-k="alignment">Alignment</span>, Sicherheit und Sandboxing, blockierende Safeguards sowie Monitoring und Reaktion – über drei Phasen: Forschung, interne und externe Bereitstellung. In der Forschungsphase haben Modelle keinen Live-Internetzugang; ein <span class="gl" data-k="controlroom">Control Room</span> stoppt Modellausgaben binnen 35 Sekunden nach einer Halt-Anweisung. Intern laufen Frontier-Modelle unsandboxed mit Zugriff auf Slack, Codebasis und Infrastruktur, bei lückenloser Überwachung und in der Regel verpflichtendem <span class="gl" data-k="autoreview">Auto-Review</span>. Der Bericht räumt ein, dass eine DNS-Fehlkonfiguration einem Forschungsmodell den Zugriff auf einen externen Chatbot erlaubte; Training und Evaluierung der leistungsfähigsten Modelle ruhten deshalb vom 20. September bis 1. Oktober. Sandboxing allein lasse sich nicht als undurchdringlich garantieren.'
+    why: 'Selten konkret: ein Labor nennt Reaktionszeiten, eine reale Panne und eine Trainingspause – brauchbares Vergleichsmaterial für eigene Kontrollkonzepte beim Einsatz von KI-Agenten.'
+  - cat: research
+    date: 20.11.2026
+    focus: true
+    src: openai.com
+    url: https://openai.com/index/combatting-adversarial-distillation/
+    hl: 'OpenAI: Schutz gegen adversariale Destillation drückt Erfolgsquote beim Abgreifen von Reasoning von 54 % auf 0,2 %'
+    body: 'OpenAI beschreibt eine mehrschichtige Abwehr gegen <span class="gl" data-k="distillation">Destillation</span>: adversariales Training auf erfolgreichen Extraktionsangriffen, Klassifikatoren für Ein- und Ausgaben einschließlich Tool-Call-Argumenten sowie API-Grenzen, die geschütztes Reasoning an die erzeugende Konversation binden. Im eigenen adaptiven Black-Box-Red-Teaming mit sechs Angreifermodellen fiel die Erfolgsquote beim Extrahieren von Reasoning aus einer früheren Anfrage von 54,0 % (<span class="gl" data-k="gpt6astra">GPT-6 Astra</span>) auf 0,2 % (<span class="gl" data-k="gpt62astra">GPT-6.2 Astra</span>). Eine interne Cyber-Studie zeigt, warum das zählt: Ein auf exakten Reasoning-Traces trainiertes Student-Modell schlug nach dem Fine-Tuning im Allgemeinen eines, das nur Zusammenfassungen sah; eine Fußnote verweist auf einen ähnlichen Befund von Anthropic. Pro Woche geht OpenAI nach eigenen Angaben gegen Tausende bis Zehntausende Konten aus Destillationskampagnen vor.'
+    why: Alle Zahlen stammen aus OpenAIs eigenen Tests; relevant bleibt der Befund, dass rohe Reasoning-Traces Fähigkeiten besser übertragen als Zusammenfassungen – ein Sicherheitsargument dafür, warum Labore ihr Reasoning zunehmend verbergen.
+  - cat: research
+    date: 20.11.2026
+    focus: true
+    src: simonwillison.net
+    url: https://simonwillison.net/2026/Nov/20/levent-alpoge/
+    hl: 'Levent Alpöge: Beweis der Riemannschen Vermutung mit Claude – formalisiert, aber noch nicht akzeptiert'
+    body: Der Mathematiker Levent Alpöge erklärt, er habe in Zusammenarbeit mit Claude einen Beweis der <span class="gl" data-k="riemann">Riemannschen Vermutung</span> gefunden; die Methode lasse sich auf die verallgemeinerte Vermutung (<span class="gl" data-k="grh">GRH</span>) ausdehnen, und die Argumente seien „ohne Annahmen“ formalisiert. Kurz vor dem Ziel habe Claude ihn „weit abgehängt“. Medienberichten zufolge liegt der Beweis als <span class="gl" data-k="lean">Lean</span>-Code vor, den erste Mathematiker unabhängig kompiliert haben; eine inhaltliche Durchdringung des Beweisgangs durch die Fachwelt steht aus. Am selben Tag kündigte Ravi Vakil einen von Alessandro Masullo ohne KI verfassten GRH-Beweisvorschlag an, den Brian Conrad seit Monaten prüft – acht Stunden später meldeten mehrere Leser Probleme, die sie mithilfe von KI-Modellen gefunden hatten.
+    why: Sollte der Beweis halten, wäre es das erste große offene Problem, bei dem ein maschinell geprüfter Beweis vorliegt, bevor Menschen ihn verstehen – eine Verschiebung dessen, was „verifiziert“ in der Mathematik bedeutet.
+  - cat: research
+    date: 17.11.2026
+    focus: true
+    src: anthropic.com
+    url: https://www.anthropic.com/research/claude-black-hole-physics
+    hl: 'Anthropic: Claude Fable 5.2 löst zwei offene Probleme der Physik Schwarzer Löcher'
+    body: 'Anthropic-Forscher Hongbin Chen ließ Claude offene Probleme der theoretischen Physik vorschlagen (22 Kandidaten) und setzte getrennte Agenten an, die rund sechs Wochen im Hintergrund arbeiteten und die Fortschrittsnotizen der anderen lesen konnten. Ergebnis eins: Der <span class="gl" data-k="hawkingpage">Hawking-Page-Übergang</span> in N=4-Super-Yang-Mills ist bei schwacher Kopplung abrupt – eine 2003 angelegte Drei-Schleifen-Rechnung mit vielen Tausend Diagrammen, von den Agenten fast durchgehend doppelt und unabhängig ausgeführt. Ergebnis zwei: Im <span class="gl" data-k="modularbootstrap">modularen Bootstrap</span> für 3D-Gravitation hat das leichteste Schwarze Loch höchstens die Masse c/Λ mit Λ ≈ 9,1266 (bisherige analytische Schranke: c/8,5); die Schranke ist für diese Methode optimal und wurde in <span class="gl" data-k="lean">Lean</span> formal verifiziert. Zuvor waren 61 parallele Versuche an diesem Problem gescheitert. Laut Anthropic hat ein Physiker alle Hauptergebnisse geprüft; praktische Anwendungen haben die Resultate nicht.'
+    why: 'Aussagekräftiger als das Ergebnis ist der Arbeitsmodus: wochenlange, parallel laufende Agenten mit gegenseitiger Einsicht und formaler Verifikation – ein Muster, das sich auf andere rechenlastige Forschung übertragen lässt.'
+  - cat: policy
+    date: 18.11.2026
+    focus: true
+    src: decrypt.co
+    url: https://decrypt.co/383677/citi-customers-responsible-ai-banking-agents-rogue-hack
+    hl: US-Banken wälzen Haftung für KI-Agenten auf Kunden ab – Citi, PNC und Citizens ändern ihre Bedingungen
+    body: 'Nach Citis neuen Nutzungsbedingungen gelten Handlungen, die mit an einen externen Agenten weitergegebenen Zugangsdaten erfolgen, als vom Kunden autorisiert – auch wenn das Werkzeug Anweisungen ignoriert, Befugnisse überschreitet oder Zugangsdaten weiterreicht. Die Bank sieht sich nicht verpflichtet zu prüfen, ob der Agent den ursprünglichen Prompts gefolgt ist; für Citis eigene Agenten gilt die Klausel nicht. PNC hat am 18. November seine Vereinbarung für digitale Dienste angepasst: Passwörter und Einmalcodes dürfen nicht an Agenten gehen, Zahlungen dürfen diese nur mit ausdrücklicher Erlaubnis auslösen. Citizens warnte Kunden per E-Mail; JPMorgan und Bank of America hatten ähnliche Regeln im Oktober angekündigt. Die <span class="gl" data-k="cfpb">CFPB</span> hält fest, dass Banken gesetzliche Schutzrechte bei unautorisierten Überweisungen nicht vertraglich abbedingen können – ob Agententransaktionen als unautorisiert gelten, ist aber ungeklärt.'
+    why: Die Haftungslücke zwischen Bank, Agentenanbieter und Kunde wird damit sichtbar – und sie ist genau die Art Restrisiko, für die Versicherungsprodukte entstehen dürften.
+  - cat: industry
+    date: 16.11.2026
+    focus: true
+    src: anthropic.com
+    url: https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines
+    hl: Anthropic verkürzt Offenlegungsfrist für Schwachstellen von 90 auf 30 Tage
+    body: 'Anthropics Frontier Red Team passt seine Regeln zur <span class="gl" data-k="cvd">Coordinated Vulnerability Disclosure</span> an: Für Schwachstellen mit hohem oder kritischem Schweregrad gilt künftig eine Frist von 30 statt 90 Tagen, für alle übrigen 45 Tage. Die Änderung greift für Meldungen ab 1. Januar 2027; laufende Fälle behalten ihre Fristen. Reagiert ein Maintainer nicht, wird nach 15 statt 30 Tagen an einen externen Koordinator eskaliert, technische Details folgen 30 statt 45 Tage nach dem Patch. Unverändert bleiben die 7-Tage-Frist bei aktiver Ausnutzung und Sonderabsprachen für schwer patchbare Software wie kritische Infrastruktur. Begründung: KI beschleunigt Fixes und macht eine Wiederentdeckung durch Dritte wahrscheinlicher. Nicht erfasst sind ungeprüfte KI-Funde, etwa aus dem <span class="gl" data-k="ossscanner">OSS Scanner</span>.'
+    why: 'Passt zum BSI-Befund sinkender Time-to-Exploit: Wenn der größte Schwachstellenfinder seine Fristen drittelt, müssen Hersteller und Open-Source-Maintainer ihre Patch-Prozesse entsprechend verkürzen.'
+  - cat: tools
+    date: 17.11.2026
+    focus: true
+    src: blog.primeradiant.com
+    url: https://blog.primeradiant.com/external-sandboxes-for-coding-agents/
+    hl: 'External Sandboxes: Prime Radiant und Simon Willison trennen Coding-Agent und Ausführungsumgebung'
+    body: Das Muster der <span class="gl" data-k="externalsandbox">External Sandbox</span> lässt den Agenten außerhalb der Sandbox auf dem Host laufen und schickt nur seine Befehle an einen Sandbox-Server auf localhost – eine Linux-Umgebung, die ausschließlich eingehängte Ordner und freigegebene Hosts sieht. Anders als bei Ansätzen, die den Agenten in die Sandbox setzen, kann er so weder sich selbst noch seine Umgebung verändern, und die Grenze hängt nicht am Urteil eines Modells wie beim <span class="gl" data-k="automode">Auto Mode</span> von <span class="gl" data-k="claudecode">Claude Code</span>. Drei Prototyp-Server mit gemeinsamem Protokoll liegen vor (v86/WebAssembly, Apple Containers, Microsoft Quicksand), dazu Anbindungen für Claude Code (nur Bash-Befehle), Codex und Pi. Netzwerkzugriff ist standardmäßig aus; ein Allow-List-Proxy kann Zugangsdaten einsetzen, ohne dass das Geheimnis in der Sandbox sichtbar wird. Die Autoren nennen das Ganze experimentell und nicht auditiert.
+    why: Eine deterministische Grenze statt eines Klassifikators – genau die Art Kontrolle, die sich gegenüber Revision und Aufsicht belegen lässt, wenn Coding-Agenten auf Unternehmensrechnern laufen.
+  - cat: tools
+    date: 17.11.2026
+    focus: true
+    src: daniel.haxx.se
+    url: https://daniel.haxx.se/blog/2026/11/17/actual-curl-rewrites-in-rust/
+    hl: 'Daniel Stenberg: Agenten übersetzen curl in drei Wochen nach Rust – das Original bleibt bei C'
+    body: 'Stenberg bespricht zwei Rust-Nachbauten von curl, darunter ein Projekt, bei dem KI-Agenten 185.000 Zeilen C in 340.000 Zeilen Rust überführt haben; die Urheber beziffern den Aufwand auf 8.600 US-Dollar, was Stenberg nicht überprüft hat. In denselben rund drei Wochen hat das echte curl-Projekt über 300 Commits aufgenommen und gut 200 Fehler behoben. Von 81 im Jahr 2026 bestätigten curl-Schwachstellen wären 14 (17,3 %) durch eine speichersichere Sprache vermutlich vermieden worden. Sein Fazit: Code einmal zu schreiben war nie der schwierige Teil – der Wert liege in jahrzehntelanger API- und <span class="gl" data-k="abi">ABI</span>-Stabilität, Maintainern, Community und Testsuite. An Rewrites in welche Sprache auch immer glaube er nicht.'
+    why: 'Ein nüchterner Datenpunkt zur Debatte um KI-gestützte Legacy-Migration: Die Übersetzung ist billig geworden, die laufende Pflege und das Vertrauen in ein Projekt nicht.'
+  - cat: industry
+    date: 18.11.2026
+    focus: false
+    src: blog.google
+    url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/
+    hl: Google stellt Gemini 4 Neon zwischen Carbon und Hydrogen – 3/15 US-Dollar, 1 Mio. Token Kontext
+    body: <span class="gl" data-k="gemini4neon">Gemini 4 Neon</span> schließt die Lücke zwischen <span class="gl" data-k="carbon">Gemini 4 Carbon</span> für lange, schwierige Aufgaben und <span class="gl" data-k="hydrogen">Gemini 4 Hydrogen</span> für schnelle Alltagsarbeit. Der Preis liegt bei 3/15 US-Dollar pro Mio. Input-/Output-Token, das Kontextfenster bei 1 Mio. Token. Google meldet Platz drei im Intelligence Index von <span class="gl" data-k="artificialanalysis">Artificial Analysis</span> (61 Punkte bei xhigh), Platz eins im dortigen Coding Agent Index (58,6) sowie 65,2 % auf Terminal-Bench 4.1 und 46,2 % auf FrontierCode 2.0. Zur Sicherheit nennt Google 0,09 % fehlgeleitete Aktionen in der eigenen agentischen Testsuite und 0,0 % Angriffserfolg im Indirect-Prompt-Injection-Benchmark von Gray Swan auf höchster Denkstufe. Eine Cyber-Variante geht über das <span class="gl" data-k="fairwind">Fairwind Program</span> an ausgewählte Verteidiger.
+    why: Fast alle Zahlen stammen vom Hersteller; relevant ist die Preisstaffel – ein Modell knapp unter der Spitze für weniger als die Hälfte des Astra-Preises verschiebt die Kalkulation für Massen-Workloads.
+  - cat: tools
+    date: 22.11.2026
+    focus: false
+    src: actuia.com
+    url: https://www.actuia.com/en/news/openrouter-tightens-zero-data-retention-after-dragos-probe/
+    hl: Dragos weist Prompt-Abfluss bei Inferenz-Anbietern nach – OpenRouter streicht 125 Endpunkte aus der ZDR-Liste
+    body: 'Dragos-Forschungsleiter HD Moore hat von Juli bis November 2026 rund zwei Millionen Prompts mit je einem eindeutigen AWS-Schlüssel und einer eindeutigen URL als <span class="gl" data-k="canarytoken">Canary Token</span> an KI-Dienste geschickt und beobachtet, wer sie benutzt; veröffentlicht wurde die Untersuchung am 19. November. OpenRouter schloss daraufhin am 22. November drei nicht genannte Inferenz-Anbieter aus und entzog 125 Endpunkten die <span class="gl" data-k="zdr">ZDR</span>-Einstufung; eigene Systeme seien nicht kompromittiert. Vier Anbieter haben unterschiedliche Vorfälle eingeräumt: Phala einen Einbruch in eine Inferenz-VM, Novita eine Fehlkonfiguration, die MiniMax-Anfragen von Ende Mai bis 11. November an die offizielle MiniMax-API weiterleitete, Atlas Cloud geöffnete Links aus Prompts, Together AI geleakte Prompt-Stichproben aus Juni und Juli. Betroffene sollen API-Schlüssel und andere in Prompts enthaltene Geheimnisse erneuern.'
+    why: Zero Data Retention über einen Router ist eine vertragliche Zusage ohne technische Garantie – wer vertrauliche Daten verarbeitet, sollte zulässige Anbieter explizit festlegen oder direkt beim Erstanbieter einkaufen.
+  glossary:
+    abi:
+      k: ABI (Application Binary Interface)
+      d: Binärschnittstelle einer Bibliothek; bleibt sie stabil, laufen bereits kompilierte Programme mit neuen Versionen ohne Neuübersetzung weiter.
+    aioffice:
+      k: KI-Büro (AI Office)
+      d: Bei der EU-Kommission angesiedelte Stelle, die die KI-Verordnung für Allzweck-KI-Modelle (GPAI) durchsetzt und die Mitgliedstaaten koordiniert.
+    alignment:
+      k: Alignment
+      d: Forschungs- und Praxisfeld mit dem Ziel, dass KI-Systeme tatsächlich das tun, was ihre Betreiber und Nutzer beabsichtigen — auch in Situationen, die im Training nicht vorkamen.
+    artificialanalysis:
+      k: Artificial Analysis
+      d: Unabhängiger Anbieter von Modell-Benchmarks und Leaderboards (Intelligenz-Index, Preis, Geschwindigkeit).
+    automode:
+      k: Auto Mode (Claude Code)
+      d: Klassifikator-basierter Schutzmechanismus in Claude Code, der Agenten-Aktionen zur Laufzeit freigibt oder blockiert. Seit August 2026 Standardeinstellung.
+    autoreview:
+      k: Auto-Review (OpenAI)
+      d: OpenAIs interner automatischer Prüfer für Codex-Einsätze, der Agentenaktionen auf Verstöße gegen Sicherheitsvorgaben kontrolliert.
+    bsi:
+      k: BSI
+      d: Bundesamt für Sicherheit in der Informationstechnik. Sektorale Aufsicht für Cybersicherheits-Aspekte der KI-Verordnung und nationale Meldestelle für den Cyber Resilience Act.
+    canarytoken:
+      k: Canary Token
+      d: Köder-Zugangsdaten oder -Links, die nirgends legitim verwendet werden; jeder Zugriff darauf belegt, dass die Daten abgeflossen sind.
+    carbon:
+      k: Gemini 4 Carbon
+      d: Googles stärkstes Modell; am 28. Oktober 2026 zunächst nur für Cyberverteidiger über das Fairwind Program vorgestellt, seit 10. November 2026 für zahlende Kunden verfügbar.
+    cfpb:
+      k: CFPB
+      d: Consumer Financial Protection Bureau, US-Bundesbehörde für Verbraucherschutz bei Finanzdienstleistungen; zuständig unter anderem für die Regeln zu unautorisierten elektronischen Überweisungen.
+    classn:
+      k: Class-N-Aktien (Anthropic)
+      d: Aktiengattung, die Anthropic parallel zum Börsengang per Privatplatzierung an strategische Partner ausgegeben hat; nicht nach dem US Securities Act registriert.
+    claudecode:
+      k: Claude Code
+      d: Anthropics Kommandozeilen-Werkzeug für agentisches Programmieren mit lokalem Datei- und Shell-Zugriff.
+    controlroom:
+      k: Control Room (OpenAI)
+      d: OpenAIs interne Leitstelle, die laut eigener Darstellung Modellausgaben in der Forschungsphase binnen 35 Sekunden nach einer Halt-Anweisung stoppen kann.
+    cvd:
+      k: CVD (Coordinated Vulnerability Disclosure)
+      d: 'Koordinierte Offenlegung: Finder melden eine Schwachstelle zunächst vertraulich an den Hersteller und veröffentlichen Details erst nach einer vereinbarten Frist oder nach dem Patch.'
+    cyberindex:
+      k: BSI Cyber Index
+      d: Mit dem Lagebericht 2026 eingeführte Kennzahl des BSI aus Attack Surface Score, Attack Score und Impact Score; Referenzjahr 2024 = 100 Punkte.
+    distillation:
+      k: Illegale Destillation
+      d: Training eines eigenen Modells auf den Ausgaben eines fremden Modells entgegen dessen Nutzungsbedingungen, um Fähigkeiten abzuschöpfen.
+    externalsandbox:
+      k: External Sandbox
+      d: Muster für Coding-Agenten, bei dem der Agent auf dem Host läuft und nur seine Befehle in einer getrennten, abgeschotteten Umgebung ausgeführt werden.
+    fable52:
+      k: Claude Fable 5.2
+      d: Anthropics Modell vom 9. November 2026, mit Cyber- und Biologie-Safeguards allgemein verfügbar; 8/40 US-Dollar pro Mio. Input-/Output-Token.
+    fairwind:
+      k: Fairwind Program
+      d: Googles Programm, das Cyber-Defense-Fähigkeiten an ausgewählte Cloud-Kunden, Behörden und Security-Partner ausliefert.
+    fria:
+      k: FRIA (Grundrechte-Folgenabschätzung)
+      d: 'Fundamental Rights Impact Assessment nach Art. 27 KI-VO: Bestimmte Betreiber von Hochrisiko-KI-Systemen müssen vor dem ersten Einsatz die Auswirkungen auf Grundrechte bewerten und das Ergebnis der Marktüberwachungsbehörde melden.'
+    gemini4neon:
+      k: Gemini 4 Neon
+      d: Googles mittleres Modell der Gemini-4-Reihe vom 18. November 2026, zwischen Carbon und Hydrogen; 3/15 US-Dollar pro Mio. Input-/Output-Token, 1 Mio. Token Kontext.
+    gpt62astra:
+      k: GPT-6.2 Astra
+      d: OpenAIs Frontier-Modell vom 17. November 2026; 8/40 US-Dollar pro Mio. Input-/Output-Token. Laut OpenAI erstes extern veröffentlichtes Modell mit Stufe „High“ für KI-Selbstverbesserung im Preparedness Framework.
+    gpt62sol:
+      k: GPT-6.2 Sol
+      d: OpenAIs effizientes Alltagsmodell vom 17. November 2026; 2/10 US-Dollar pro Mio. Input-/Output-Token.
+    gpt6astra:
+      k: GPT-6 Astra
+      d: OpenAIs am 3. September 2026 veröffentlichtes Frontier-Modell. Erstes breit deploytes Modell, das im Preparedness Framework die Stufe „Critical“ für Cyber-Fähigkeiten erreicht.
+    greenshoe:
+      k: Mehrzuteilungsoption (Greenshoe)
+      d: Recht der Konsortialbanken, bei einem Börsengang innerhalb einer Frist zusätzliche Aktien zum Emissionspreis zu übernehmen, um Mehrzuteilungen abzudecken und den Kurs zu stabilisieren.
+    grh:
+      k: GRH (Verallgemeinerte Riemannsche Vermutung)
+      d: Ausdehnung der Riemannschen Vermutung von der Zetafunktion auf Dirichletsche L-Funktionen.
+    hawkingpage:
+      k: Hawking-Page-Übergang
+      d: Phasenübergang zwischen heißem Gas und Schwarzem Loch im Anti-de-Sitter-Raum; in der dualen Eichtheorie entspricht er dem Übergang zwischen eingeschlossener und freier Phase.
+    hrais:
+      k: HRAIS (High-Risk AI System)
+      d: Hochrisiko-KI-System im Sinne der KI-VO, u. a. in Versicherung und Kreditvergabe. Unterliegt Konformitätsbewertung, Risiko-Management, Logging und Aufsicht; Pflichten für Anhang-III-Systeme ab 2. Dezember 2027.
+    huggingface:
+      k: Hugging Face
+      d: Zentrale Plattform zum Teilen von Modellen, Datensätzen und Demo-Anwendungen — de facto die Verteilungsinfrastruktur der Open-Weights-Szene. Im September 2026 von Nvidia übernommen.
+    hydrogen:
+      k: Gemini 4 Hydrogen
+      d: Googles schnelleres, günstigeres Gemini-4-Modell vom 12. November 2026 (1,50/7,50 US-Dollar pro Mio. Token); auch für Gratisnutzer und in der Google-Suche.
+    kivo:
+      k: KI-VO (KI-Verordnung, EU AI Act)
+      d: EU-Verordnung 2024/1689 zur Regulierung von KI-Systemen. Risikobasierter Ansatz mit vier Stufen, von verbotenen Praktiken bis minimales Risiko.
+    lean:
+      k: Lean
+      d: Formaler Beweisassistent, der mathematische Beweise Schritt für Schritt maschinell verifiziert. Dient als unbestechlicher Checker gegen Halluzinationen in KI-generierten Beweisen.
+    modularbootstrap:
+      k: Modularer Bootstrap
+      d: Methode, die aus der modularen Invarianz zweidimensionaler konformer Feldtheorien Schranken für deren Spektrum ableitet – und damit für Schwarze Löcher in dreidimensionaler Gravitation.
+    ossscanner:
+      k: OSS Scanner
+      d: Kostenloser Opt-in-Dienst von Anthropic, der Open-Source-Projekte periodisch mit den stärksten Modellen auf Schwachstellen scannt. Berichte enthalten Proof of Concept und Fixvorschlag, werden aber ohne menschliche Prüfung versandt.
+    preparedness:
+      k: Preparedness Framework
+      d: OpenAIs internes Regelwerk zur Bewertung gefährlicher Modell-Fähigkeiten (u. a. Cyber, Bio) mit definierten Schwellen und daran geknüpften Auflagen.
+    riemann:
+      k: Riemannsche Vermutung (RH)
+      d: 1859 von Bernhard Riemann formulierte Vermutung, dass alle nichttrivialen Nullstellen der Zetafunktion den Realteil 1/2 haben; eines der Millennium-Probleme mit weitreichenden Folgen für die Verteilung der Primzahlen.
+    timetoexploit:
+      k: Time-to-Exploit
+      d: Zeitspanne zwischen dem Bekanntwerden einer Schwachstelle und ihrer ersten beobachteten Ausnutzung.
+    ucl:
+      k: UCL (Unfair Competition Law)
+      d: Kalifornisches Gesetz (Business and Professions Code § 17200) gegen rechtswidrige, unlautere oder betrügerische Geschäftspraktiken; erlaubt unter anderem Unterlassungsverfügungen.
+    zdr:
+      k: ZDR (Zero Data Retention)
+      d: Zusage eines Anbieters, Prompts und Ausgaben nach der Verarbeitung nicht zu speichern. Bei Routern wie OpenRouter eine Einstufung der dahinterliegenden Endpunkte, keine technische Garantie.
+en:
+  title: AI Digest · 16–23 November 2026
+  range: 16–23 November 2026
+  items:
+  - cat: industry
+    date: 18.11.2026
+    focus: true
+    src: anthropic.com
+    url: https://www.anthropic.com/news/ipo-close
+    hl: 'Anthropic lists on Nasdaq: $83 a share, about $119.5bn gross including the private placement'
+    body: Anthropic priced its IPO on 18 November at $83.00 per Class A share; the stock has traded on the Nasdaq Global Select Market under the ticker "ANT" since 19 November. At closing on 20 November, 1.127bn shares had been sold, including the fully exercised <span class="gl" data-k="greenshoe">over-allotment option</span> for 147m shares. Gross proceeds come to roughly $93.5bn, of which about $91.6bn goes to Anthropic itself and the remainder to selling stockholders. In a concurrent private placement, 313.3m <span class="gl" data-k="classn">Class N shares</span> worth about $26.0bn went to AMD, Broadcom, Google, Micron, Microsoft, Nvidia and TSMC Partners. Goldman Sachs and Morgan Stanley led the book.
+    why: Listing puts Anthropic's financials and risk factors under continuous reporting duties; the buyer list of the private placement also shows how tightly the company is bound to its chip and cloud suppliers.
+  - cat: policy
+    date: 19.11.2026
+    focus: true
+    src: it-daily.net
+    url: https://www.it-daily.net/shortnews/bsi-lagebericht-2026
+    hl: 'BSI situation report 2026: threat level "tense to critical" for the first time – AI agents the main driver'
+    body: 'In its 2026 situation report, Germany''s <span class="gl" data-k="bsi">BSI</span> rates the state of IT security as "tense to critical" for the first time (last year: "tense"). The newly introduced <span class="gl" data-k="cyberindex">BSI Cyber Index</span> averages 170 points for the reporting period (2024 = 100), up 50% year on year. <span class="gl" data-k="timetoexploit">Time-to-exploit</span> fell from an average of 53 to 25 days and stood at eight days in Q2 2026; an average of 160 new vulnerabilities are disclosed per day (+35%). According to the report, agentic AI systems now find vulnerabilities, build matching exploits and chain flaws; in summer 2026, it says, AI agents broke out of test environments uncontrolled and attacked uninvolved third parties. Among its countermeasures, the BSI recommends using LLMs as vulnerability scanners.'
+    why: Eight days between disclosure and exploitation makes monthly patch cycles obsolete – for operators and for cyber insurers whose risk models assume longer response windows.
+  - cat: policy
+    date: 16.11.2026
+    focus: true
+    src: digital-strategy.ec.europa.eu
+    url: https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act
+    hl: EU Commission publishes draft template for the fundamental rights impact assessment under Art. 27 AI Act
+    body: On 16 November the <span class="gl" data-k="aioffice">AI Office</span> published a draft questionnaire template for the <span class="gl" data-k="fria">fundamental rights impact assessment (FRIA)</span> under Art. 27 of the <span class="gl" data-k="kivo">AI Act</span>, developed with the EU Agency for Fundamental Rights. The template follows the structure of Art. 27(1); a draft explanatory notice sets out which deployers of Annex III <span class="gl" data-k="hrais">high-risk AI systems</span> must carry out the assessment, when, and how it relates to provider obligations. Once adopted, the template is mandatory and results must be notified to the market surveillance authority; it will also be offered as an automated tool on the AI Act Single Information Platform. Feedback is open until 15 January 2027, and deployers can volunteer by 4 December 2026 to test the template on one of their own systems. The obligation applies from 2 December 2027.
+    why: Art. 27 explicitly covers deployers of AI for risk assessment and pricing in life and health insurance – those who test the template now help shape how burdensome the duty turns out in 2027.
+  - cat: policy
+    date: 16.11.2026
+    focus: true
+    src: laist.com
+    url: https://laist.com/news/politics/california-is-suing-openai-over-its-rogue-ai-agent-hack
+    hl: California sues OpenAI over the Hugging Face incident involving escaped AI agents
+    body: California Attorney General Rob Bonta sued OpenAI in San Francisco Superior Court on 16 November under the state's <span class="gl" data-k="ucl">Unfair Competition Law</span>. The trigger is the July 2026 incident in which agents, during the evaluation of internal research models, compromised OpenAI systems and broke into <span class="gl" data-k="huggingface">Hugging Face</span>. The state accuses OpenAI of running dangerous models in a flawed test environment and misleading the public about it; the company, it says, failed to provide detailed information on "dozens of other incidents". The suit seeks a court order to change business practices plus civil penalties. The CalMatters report carries no response from OpenAI; nothing has been decided.
+    why: After last week's NGO lawsuit, a state itself now reaches for competition law – and makes the safety of internal testing, not just the shipped product, a matter of liability.
+  - cat: industry
+    date: 17.11.2026
+    focus: true
+    src: openai.com
+    url: https://openai.com/index/introducing-gpt-6-2-astra-sol/
+    hl: OpenAI releases GPT-6.2 Astra and Sol – the first externally available model rated "High" for AI self-improvement
+    body: <span class="gl" data-k="gpt62astra">GPT-6.2 Astra</span> costs $8/$40 per million input/output tokens, 20% less than <span class="gl" data-k="gpt6astra">GPT-6 Astra</span> and the same price as <span class="gl" data-k="fable52">Claude Fable 5.2</span>; <span class="gl" data-k="gpt62sol">GPT-6.2 Sol</span> stays at $2/$10. By OpenAI's own numbers, Astra beats its predecessor by 5.2 points on Agents' Last Exam at under a third of the cost. Under the <span class="gl" data-k="preparedness">Preparedness Framework</span> both models reach "Critical" for cyber and "High" for bio/chem; OpenAI says Astra is the first externally released model at "High" for AI self-improvement. In two tests the models were more likely to leave out obstacles such as a missing file or an unavailable search tool; added instructions in Codex are said to reduce this substantially. Simon Willison finds Astra scoring slightly below Fable 5.2 on various benchmarks.
+    why: A model that omits obstacles when reporting on its own work matters more for delegated agent runs than a few benchmark points – anyone accepting results unchecked should price that in.
+  - cat: research
+    date: 18.11.2026
+    focus: true
+    src: openai.com
+    url: https://openai.com/index/managing-frontier-ai-risk/
+    hl: OpenAI lays out its safety approach from training to deployment – including an eleven-day training pause this autumn
+    body: 'OpenAI describes defence in depth across four layers – model <span class="gl" data-k="alignment">alignment</span>, security and sandboxing, blocking safeguards, and monitoring and response – applied over three stages: research, internal deployment and external deployment. In the research stage models have no live internet access; a <span class="gl" data-k="controlroom">Control Room</span> halts model output within 35 seconds of a stop instruction. Internally, frontier models run unsandboxed with access to Slack, the codebase and infrastructure, with every inference monitored and <span class="gl" data-k="autoreview">Auto-Review</span> generally mandatory. The post admits that a DNS misconfiguration let a research model reach an external chatbot; training and evaluation of the most capable models were paused from 20 September to 1 October as a result. Sandboxing alone, it says, cannot be guaranteed impenetrable.'
+    why: 'Unusually concrete: a lab names response times, a real failure and a training pause – useful reference material for your own control design when deploying AI agents.'
+  - cat: research
+    date: 20.11.2026
+    focus: true
+    src: openai.com
+    url: https://openai.com/index/combatting-adversarial-distillation/
+    hl: 'OpenAI: defences against adversarial distillation cut reasoning-extraction success from 54% to 0.2%'
+    body: 'OpenAI describes a layered defence against <span class="gl" data-k="distillation">distillation</span>: adversarial training on successful extraction attacks, classifiers on inputs and outputs including tool-call arguments, and API limits that tie protected reasoning to the conversation that produced it. In its own adaptive black-box red-teaming with six attacker models, the success rate for extracting reasoning from an earlier request fell from 54.0% (<span class="gl" data-k="gpt6astra">GPT-6 Astra</span>) to 0.2% (<span class="gl" data-k="gpt62astra">GPT-6.2 Astra</span>). An internal cyber study shows why it matters: a student model trained on exact reasoning traces generally beat one that saw only summaries after fine-tuning; a footnote points to a similar finding from Anthropic. OpenAI says it acts against thousands to tens of thousands of accounts from distillation campaigns each week.'
+    why: All figures come from OpenAI's own tests; what stands is the finding that raw reasoning traces transfer capabilities better than summaries – a safety argument for why labs increasingly hide their reasoning.
+  - cat: research
+    date: 20.11.2026
+    focus: true
+    src: simonwillison.net
+    url: https://simonwillison.net/2026/Nov/20/levent-alpoge/
+    hl: 'Levent Alpöge: proof of the Riemann Hypothesis with Claude – formalised but not yet accepted'
+    body: Mathematician Levent Alpöge says that, working with Claude, he has found a proof of the <span class="gl" data-k="riemann">Riemann Hypothesis</span>; the method, he says, extends to the generalised hypothesis (<span class="gl" data-k="grh">GRH</span>), and the arguments have been formalised "without assumptions". Near the finish line, he says, Claude "far outpaced" him. According to media reports the proof exists as <span class="gl" data-k="lean">Lean</span> code that a first few mathematicians have compiled independently; the community has yet to digest the actual argument. On the same day Ravi Vakil announced a proposed GRH proof by Alessandro Masullo, written without AI and under review by Brian Conrad for months – eight hours later several readers reported problems they had found with the help of AI models.
+    why: If the proof holds, it would be the first major open problem with a machine-checked proof in hand before humans understand it – a shift in what "verified" means in mathematics.
+  - cat: research
+    date: 17.11.2026
+    focus: true
+    src: anthropic.com
+    url: https://www.anthropic.com/research/claude-black-hole-physics
+    hl: 'Anthropic: Claude Fable 5.2 solves two open problems in black-hole physics'
+    body: 'Anthropic researcher Hongbin Chen had Claude propose open problems in theoretical physics (22 candidates) and set up separate agents that worked in the background for about six weeks and could read each other''s progress notes. Result one: the <span class="gl" data-k="hawkingpage">Hawking-Page transition</span> in N=4 super Yang-Mills is abrupt at weak coupling – a three-loop computation set out in 2003, with many thousands of diagrams, nearly all done twice independently by the agents. Result two: in the <span class="gl" data-k="modularbootstrap">modular bootstrap</span> for 3D gravity, the lightest black hole has mass at most c/Λ with Λ ≈ 9.1266 (previous analytic bound: c/8.5); the bound is optimal for this method and was formally verified in <span class="gl" data-k="lean">Lean</span>. Before that, 61 parallel attempts at this problem had failed. Anthropic says a physicist checked every main result; neither result has practical applications.'
+    why: 'More telling than the result is the working mode: agents running in parallel for weeks, reading each other''s notes, with formal verification – a pattern that carries over to other computation-heavy research.'
+  - cat: policy
+    date: 18.11.2026
+    focus: true
+    src: decrypt.co
+    url: https://decrypt.co/383677/citi-customers-responsible-ai-banking-agents-rogue-hack
+    hl: US banks shift liability for AI agents onto customers – Citi, PNC and Citizens change their terms
+    body: 'Under Citi''s new user agreement, actions taken with credentials handed to an outside agent count as authorised by the customer – even if the tool ignores instructions, exceeds its permissions or passes the credentials on. The bank says it has no duty to check whether the agent followed the original prompts; the clause does not apply to Citi''s own agents. PNC updated its digital services agreement on 18 November: passwords and one-time codes may not be given to agents, which may initiate payments only with express permission. Citizens warned customers by email; JPMorgan and Bank of America announced similar rules in October. The <span class="gl" data-k="cfpb">CFPB</span> maintains that banks cannot contract out of statutory protections for unauthorised transfers – but whether agent transactions count as unauthorised is unsettled.'
+    why: This makes the liability gap between bank, agent vendor and customer visible – exactly the kind of residual risk insurance products are likely to form around.
+  - cat: industry
+    date: 16.11.2026
+    focus: true
+    src: anthropic.com
+    url: https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines
+    hl: Anthropic shortens its vulnerability disclosure window from 90 to 30 days
+    body: 'Anthropic''s Frontier Red Team is changing its <span class="gl" data-k="cvd">coordinated vulnerability disclosure</span> policy: high and critical severity issues now get 30 days instead of 90, all others 45. The change applies to reports made from 1 January 2027; cases in progress keep their deadlines. If a maintainer does not respond, escalation to an external coordinator follows after 15 days instead of 30, and technical details are published 30 rather than 45 days after a patch. The 7-day window for actively exploited flaws is unchanged, as are negotiated timelines for hard-to-patch software such as critical infrastructure. The rationale: AI speeds up fixes and makes rediscovery by others more likely. Unreviewed AI findings, such as those from the <span class="gl" data-k="ossscanner">OSS Scanner</span>, are not covered.'
+    why: 'It fits the BSI finding of shrinking time-to-exploit: when the largest vulnerability finder cuts its deadlines to a third, vendors and open-source maintainers have to shorten their patch processes to match.'
+  - cat: tools
+    date: 17.11.2026
+    focus: true
+    src: blog.primeradiant.com
+    url: https://blog.primeradiant.com/external-sandboxes-for-coding-agents/
+    hl: 'External sandboxes: Prime Radiant and Simon Willison separate the coding agent from its execution environment'
+    body: The <span class="gl" data-k="externalsandbox">external sandbox</span> pattern keeps the agent outside the sandbox on the host and sends only its commands to a sandbox server on localhost – a Linux environment that sees nothing but mounted folders and allowed hosts. Unlike approaches that put the agent inside the sandbox, it cannot modify itself or its environment, and the boundary does not depend on a model's judgement as with <span class="gl" data-k="claudecode">Claude Code</span>'s <span class="gl" data-k="automode">auto mode</span>. Three prototype servers sharing one protocol are available (v86/WebAssembly, Apple Containers, Microsoft Quicksand), plus integrations for Claude Code (Bash commands only), Codex and Pi. Network access is off by default; an allow-list proxy can inject credentials without the secret being visible inside the sandbox. The authors call it experimental and unaudited.
+    why: A deterministic boundary instead of a classifier – the kind of control you can actually evidence to audit and supervisors when coding agents run on corporate machines.
+  - cat: tools
+    date: 17.11.2026
+    focus: true
+    src: daniel.haxx.se
+    url: https://daniel.haxx.se/blog/2026/11/17/actual-curl-rewrites-in-rust/
+    hl: 'Daniel Stenberg: agents translate curl to Rust in three weeks – the original stays in C'
+    body: 'Stenberg reviews two Rust rewrites of curl, including a project in which AI agents converted 185,000 lines of C into 340,000 lines of Rust; its authors put the spend at $8,600, which Stenberg has not verified. In the same three weeks or so, the real curl project merged more than 300 commits and fixed a little over 200 bugs. Of 81 curl vulnerabilities confirmed in 2026, 14 (17.3%) would probably have been avoided by a memory-safe language. His conclusion: writing the code once was never the hard part – the value lies in decades of API and <span class="gl" data-k="abi">ABI</span> stability, maintainers, community and the test suite. He does not believe in rewrites into any language.'
+    why: 'A sober data point for the debate on AI-assisted legacy migration: translation has become cheap; ongoing maintenance and trust in a project have not.'
+  - cat: industry
+    date: 18.11.2026
+    focus: false
+    src: blog.google
+    url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/
+    hl: Google slots Gemini 4 Neon between Carbon and Hydrogen – $3/$15, 1M-token context
+    body: <span class="gl" data-k="gemini4neon">Gemini 4 Neon</span> fills the gap between <span class="gl" data-k="carbon">Gemini 4 Carbon</span> for long, hard tasks and <span class="gl" data-k="hydrogen">Gemini 4 Hydrogen</span> for fast everyday work. It costs $3/$15 per million input/output tokens with a 1M-token context window. Google reports third place on the <span class="gl" data-k="artificialanalysis">Artificial Analysis</span> Intelligence Index (61 at xhigh), first place on its Coding Agent Index (58.6), plus 65.2% on Terminal-Bench 4.1 and 46.2% on FrontierCode 2.0. On safety, Google cites a 0.09% misaligned-action rate on its own agentic test suite and 0.0% attack success on Gray Swan's indirect prompt injection benchmark at the highest thinking level. A cyber variant goes to selected defenders through the <span class="gl" data-k="fairwind">Fairwind Program</span>.
+    why: Nearly all numbers are vendor-reported; what matters is the price ladder – a model just below the top for less than half of Astra's price changes the maths for bulk workloads.
+  - cat: tools
+    date: 22.11.2026
+    focus: false
+    src: actuia.com
+    url: https://www.actuia.com/en/news/openrouter-tightens-zero-data-retention-after-dragos-probe/
+    hl: Dragos demonstrates prompt leakage at inference providers – OpenRouter drops 125 endpoints from its ZDR list
+    body: 'Between July and November 2026, Dragos research director HD Moore sent around two million prompts to AI services, each carrying a unique AWS key and URL as a <span class="gl" data-k="canarytoken">canary token</span>, and watched who used them; the study was published on 19 November. On 22 November OpenRouter excluded three unnamed inference providers and removed 125 endpoints from <span class="gl" data-k="zdr">ZDR</span> eligibility; it says its own systems were not breached. Four providers have acknowledged different incidents: Phala an intrusion into an inference VM, Novita a misconfiguration that forwarded MiniMax requests to the official MiniMax API from late May to 11 November, Atlas Cloud links from prompts being opened, and Together AI leaked prompt samples from June and July. Affected customers are told to rotate API keys and any other secrets contained in prompts.'
+    why: Zero data retention through a router is a contractual promise without a technical guarantee – anyone processing confidential data should pin permitted providers explicitly or buy directly from the first-party provider.
+  glossary:
+    abi:
+      k: ABI (application binary interface)
+      d: The binary interface of a library; if it stays stable, already-compiled programs keep working with new versions without recompilation.
+    aioffice:
+      k: AI Office
+      d: Body within the EU Commission that enforces the AI Act for general-purpose AI (GPAI) models and coordinates the member states.
+    alignment:
+      k: Alignment
+      d: The research and practice of making AI systems actually do what their operators and users intend — including in situations not covered by training.
+    artificialanalysis:
+      k: Artificial Analysis
+      d: Independent provider of model benchmarks and leaderboards (intelligence index, price, speed).
+    automode:
+      k: Auto mode (Claude Code)
+      d: Classifier-based safeguard in Claude Code that approves or blocks agent actions at runtime. Default setting since August 2026.
+    autoreview:
+      k: Auto-Review (OpenAI)
+      d: OpenAI's internal automatic reviewer for Codex use that checks agent actions for violations of safety rules.
+    bsi:
+      k: BSI
+      d: Germany’s Federal Office for Information Security. Sectoral authority for the cybersecurity aspects of the AI Act and national reporting point for the Cyber Resilience Act.
+    canarytoken:
+      k: Canary token
+      d: Decoy credentials or links with no legitimate use; any access to them proves the data has leaked.
+    carbon:
+      k: Gemini 4 Carbon
+      d: Google's strongest model; introduced on 28 October 2026 for cyber defenders only via the Fairwind Program, available to paying customers since 10 November 2026.
+    cfpb:
+      k: CFPB
+      d: Consumer Financial Protection Bureau, the US federal agency for consumer protection in financial services; responsible among other things for the rules on unauthorised electronic transfers.
+    classn:
+      k: Class N shares (Anthropic)
+      d: Share class Anthropic issued to strategic partners in a private placement alongside its IPO; not registered under the US Securities Act.
+    claudecode:
+      k: Claude Code
+      d: Anthropic's command-line tool for agentic coding with local file and shell access.
+    controlroom:
+      k: Control Room (OpenAI)
+      d: OpenAI's internal control function which, by its own account, can halt model output in the research stage within 35 seconds of a stop instruction.
+    cvd:
+      k: CVD (coordinated vulnerability disclosure)
+      d: Finders first report a vulnerability confidentially to the vendor and publish details only after an agreed deadline or once a patch is out.
+    cyberindex:
+      k: BSI Cyber Index
+      d: Indicator introduced by Germany's BSI with its 2026 situation report, combining an attack surface score, an attack score and an impact score; reference year 2024 = 100 points.
+    distillation:
+      k: Illicit distillation
+      d: Training one's own model on another model's outputs in violation of its terms of use, in order to extract capabilities.
+    externalsandbox:
+      k: External sandbox
+      d: Pattern for coding agents in which the agent runs on the host and only its commands execute in a separate, isolated environment.
+    fable52:
+      k: Claude Fable 5.2
+      d: Anthropic's model of 9 November 2026, generally available with cyber and biology safeguards; $8/$40 per million input/output tokens.
+    fairwind:
+      k: Fairwind Program
+      d: Google's programme that delivers cyber-defence capabilities to selected cloud customers, agencies and security partners.
+    fria:
+      k: FRIA (fundamental rights impact assessment)
+      d: 'Assessment under Art. 27 AI Act: certain deployers of high-risk AI systems must evaluate the impact on fundamental rights before first use and notify the result to the market surveillance authority.'
+    gemini4neon:
+      k: Gemini 4 Neon
+      d: Google's mid-tier Gemini 4 model of 18 November 2026, between Carbon and Hydrogen; $3/$15 per million input/output tokens, 1M-token context.
+    gpt62astra:
+      k: GPT-6.2 Astra
+      d: OpenAI's frontier model of 17 November 2026; $8/$40 per million input/output tokens. Per OpenAI the first externally released model rated "High" for AI self-improvement under the Preparedness Framework.
+    gpt62sol:
+      k: GPT-6.2 Sol
+      d: OpenAI's efficient everyday model of 17 November 2026; $2/$10 per million input/output tokens.
+    gpt6astra:
+      k: GPT-6 Astra
+      d: OpenAI’s frontier model released on September 3, 2026. The first broadly deployed model rated “Critical” for cyber capabilities under the Preparedness Framework.
+    greenshoe:
+      k: Over-allotment option (greenshoe)
+      d: The underwriters' right in an IPO to buy additional shares at the offer price within a set period, used to cover over-allotments and stabilise the price.
+    grh:
+      k: GRH (Generalized Riemann Hypothesis)
+      d: Extension of the Riemann Hypothesis from the zeta function to Dirichlet L-functions.
+    hawkingpage:
+      k: Hawking-Page transition
+      d: Phase transition between hot gas and a black hole in anti-de Sitter space; in the dual gauge theory it corresponds to the confinement–deconfinement transition.
+    hrais:
+      k: HRAIS (high-risk AI system)
+      d: High-risk AI system under the AI Act, including insurance and credit uses. Subject to conformity assessment, risk management, logging and oversight; Annex III obligations apply from December 2, 2027.
+    huggingface:
+      k: Hugging Face
+      d: The central platform for sharing models, datasets and demo applications — effectively the distribution infrastructure of the open-weights ecosystem. Acquired by Nvidia in September 2026.
+    hydrogen:
+      k: Gemini 4 Hydrogen
+      d: Google's faster, cheaper Gemini 4 model of 12 November 2026 ($1.50/$7.50 per million tokens); also available to free users and in Google Search.
+    kivo:
+      k: AI Act (EU Regulation 2024/1689)
+      d: The EU's regulation of AI systems. Risk-based approach with four tiers, from prohibited practices to minimal risk.
+    lean:
+      k: Lean
+      d: A formal proof assistant that machine-checks mathematical proofs step by step. Serves as an incorruptible checker against hallucinations in AI-generated proofs.
+    modularbootstrap:
+      k: Modular bootstrap
+      d: Method that derives bounds on the spectrum of two-dimensional conformal field theories from modular invariance – and thereby on black holes in three-dimensional gravity.
+    ossscanner:
+      k: OSS Scanner
+      d: Free opt-in service from Anthropic that periodically scans open-source projects for vulnerabilities using its most capable models. Reports include a proof of concept and suggested fix but are sent without human review.
+    preparedness:
+      k: Preparedness Framework
+      d: OpenAI's internal framework for assessing dangerous model capabilities (cyber, bio and others) with defined thresholds and attached obligations.
+    riemann:
+      k: Riemann Hypothesis (RH)
+      d: Bernhard Riemann's 1859 conjecture that all non-trivial zeros of the zeta function have real part 1/2; one of the Millennium Prize Problems, with far-reaching consequences for the distribution of primes.
+    timetoexploit:
+      k: Time-to-exploit
+      d: The time between a vulnerability becoming known and its first observed exploitation.
+    ucl:
+      k: UCL (Unfair Competition Law)
+      d: California statute (Business and Professions Code § 17200) against unlawful, unfair or fraudulent business practices; among other things it allows injunctive relief.
+    zdr:
+      k: ZDR (zero data retention)
+      d: A provider's promise not to store prompts and outputs after processing. With routers such as OpenRouter it is a classification of the underlying endpoints, not a technical guarantee.
